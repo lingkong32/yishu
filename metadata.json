@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Studio - Nano Banana",
+  "description": "A professional AI photo studio tool powered by Gemini Nano Banana models. Upload a portrait to generate 6 distinct artistic styles instantly.",
+  "requestFramePermissions": []
+}
